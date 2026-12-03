@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-paper text-ink; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+  body { @apply font-sans text-base leading-relaxed md:text-lg; }
+  a { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ochre-700 focus-visible:ring-offset-2; }
+  input, select, button { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ochre-700 focus-visible:ring-offset-2; }
+  main:focus { outline: none; }
+}
